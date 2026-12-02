@@ -1,13 +1,19 @@
 {
-  "versionCode": 68,
-  "versionName": "0.0.1.11",
+  "versionCode": 69,
+  "versionName": "0.0.1.12",
   "releaseDate": "2026-12-02",
-  "notes": "（测试版）修复网页端点击「下载」无反应：新增下载确认框，点击下载先弹窗确认文件名与来源\n全路径捕获下载意图（fetch/XHR/window.open/a标签/button文字），覆盖后台管理页下载接口\n相对地址自动转绝对，下载带登录 Cookie，通知栏可跟踪进度",
-  "giteeApk": "https://gitee.com/izhuoe/nas-hub-update/releases/download/v0.0.1.11/lansou.browser0.0.1.11.apk",
-  "githubApk": "https://github.com/joyli/nas-hub-update/releases/download/v0.0.1.11/lansou.browser0.0.1.11.apk",
+  "notes": "（测试版）修复下载文件名被改写：原样保留站点给出的文件名与后缀，不再按 MIME 追加或替换后缀\nblob 下载保留原始文件名，不再用 UUID 末段命名\n仅在完全拿不到文件名时才用时间戳兜底",
+  "giteeApk": "https://gitee.com/izhuoe/nas-hub-update/releases/download/v0.0.1.12/lansou.browser0.0.1.12.apk",
+  "githubApk": "https://github.com/joyli/nas-hub-update/releases/download/v0.0.1.12/lansou.browser0.0.1.12.apk",
   "forceUpdate": false,
   "minSupportCode": 36,
   "history": [
+    {
+      "versionName": "0.0.1.12",
+      "versionCode": 69,
+      "date": "2026-12-02",
+      "notes": "（测试版）修复下载文件名被改写：原样保留站点给出的文件名与后缀，不再按 MIME 追加或替换后缀\nblob 下载保留原始文件名，不再用 UUID 末段命名\n仅在完全拿不到文件名时才用时间戳兜底"
+    },
     {
       "versionName": "0.0.1.11",
       "versionCode": 68,
