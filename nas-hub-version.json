@@ -1,13 +1,19 @@
 {
-  "versionCode": 69,
-  "versionName": "0.1.12",
-  "releaseDate": "2026-12-02",
-  "notes": "修复下载文件名被改写：原样保留站点给出的文件名与后缀，不再按 MIME 追加或替换后缀\nblob 下载保留原始文件名，不再用 UUID 末段命名\n仅在完全拿不到文件名时才用时间戳兜底",
-  "giteeApk": "https://gitee.com/izhuoe/nas-hub-update/releases/download/v0.1.12/lansou.browser0.1.12.apk",
-  "githubApk": "https://github.com/joyli/nas-hub-update/releases/download/v0.1.12/lansou.browser0.1.12.apk",
+  "versionCode": 70,
+  "versionName": "0.1.13",
+  "releaseDate": "2026-12-05",
+  "notes": "修复迅雷网盘等下载工具页面误弹「下载文件」确认框：这类页面的下载由站点自身处理，浏览器不再拦截\n下载拦截改为仅在用户主动点击下载后触发，页面自动加载的任务接口不再误弹\n排除 tasks/list/query 等纯数据接口，避免文件名变成「tasks」之类的接口名",
+  "giteeApk": "https://gitee.com/izhuoe/nas-hub-update/releases/download/v0.1.13/lansou.browser0.1.13.apk",
+  "githubApk": "https://github.com/joyli/nas-hub-update/releases/download/v0.1.13/lansou.browser0.1.13.apk",
   "forceUpdate": false,
   "minSupportCode": 36,
   "history": [
+    {
+      "versionName": "0.1.13",
+      "versionCode": 70,
+      "date": "2026-12-05",
+      "notes": "修复迅雷网盘等下载工具页面误弹「下载文件」确认框：这类页面的下载由站点自身处理，浏览器不再拦截\n下载拦截改为仅在用户主动点击下载后触发，页面自动加载的任务接口不再误弹\n排除 tasks/list/query 等纯数据接口，避免文件名变成「tasks」之类的接口名"
+    },
     {
       "versionName": "0.1.12",
       "versionCode": 69,
