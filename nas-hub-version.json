@@ -1,13 +1,19 @@
 {
-  "versionCode": 70,
-  "versionName": "0.1.13",
-  "releaseDate": "2026-12-05",
-  "notes": "修复迅雷网盘等下载工具页面误弹「下载文件」确认框：这类页面的下载由站点自身处理，浏览器不再拦截\n下载拦截改为仅在用户主动点击下载后触发，页面自动加载的任务接口不再误弹\n排除 tasks/list/query 等纯数据接口，避免文件名变成「tasks」之类的接口名",
-  "giteeApk": "https://gitee.com/izhuoe/nas-hub-update/releases/download/v0.1.13/lansou.browser0.1.13.apk",
-  "githubApk": "https://github.com/joyli/nas-hub-update/releases/download/v0.1.13/lansou.browser0.1.13.apk",
+  "versionCode": 71,
+  "versionName": "0.1.14",
+  "releaseDate": "2026-12-09",
+  "notes": "新增应用内下载列表：菜单「下载」直接进入，网页下载的文件实时显示进度与状态\n下载列表支持点击打开已完成文件、删除记录、一键清空\n修复 qBittorrent / 迅雷等下载工具页面误弹下载确认框：改用白名单正判定，只有明确的文件后缀或下载动作才识别为下载\n新增「下载文件类型」设置（通用设置内）：可自定义可识别的文件后缀，逗号分隔，支持恢复默认\nqBittorrent 的 maindata、迅雷的 tasks 等轮询接口不再触发下载框",
+  "giteeApk": "https://gitee.com/izhuoe/nas-hub-update/releases/download/v0.1.14/lansou.browser0.1.14.apk",
+  "githubApk": "https://github.com/joyli/nas-hub-update/releases/download/v0.1.14/lansou.browser0.1.14.apk",
   "forceUpdate": false,
   "minSupportCode": 36,
   "history": [
+    {
+      "versionName": "0.1.14",
+      "versionCode": 71,
+      "date": "2026-12-09",
+      "notes": "新增应用内下载列表：菜单「下载」直接进入，网页下载的文件实时显示进度与状态\n下载列表支持点击打开已完成文件、删除记录、一键清空\n修复 qBittorrent / 迅雷等下载工具页面误弹下载确认框：改用白名单正判定，只有明确的文件后缀或下载动作才识别为下载\n新增「下载文件类型」设置（通用设置内）：可自定义可识别的文件后缀，逗号分隔，支持恢复默认\nqBittorrent 的 maindata、迅雷的 tasks 等轮询接口不再触发下载框"
+    },
     {
       "versionName": "0.1.13",
       "versionCode": 70,
